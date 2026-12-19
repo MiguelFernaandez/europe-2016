@@ -2,16 +2,15 @@
 
 ## Abrir el juego
 
-1. Abre Chrome en Android y visita https://miguelfernaandez.github.io/europe-2016/ cuando GitHub Pages termine su primera publicación.
-2. Si todavía aparece 404, espera unos minutos y vuelve a cargar: GitHub debe completar el despliegue de Pages.
-3. Opcional: Chrome ⋮ → **Añadir a pantalla de inicio** para crear un acceso directo.
+1. Abre [EUROPA 2016](https://miguelfernaandez.github.io/europe-2016/) en Chrome para Android.
+2. Opcional: Chrome ⋮ → **Añadir a pantalla de inicio** para crear un acceso directo.
 
 La partida se guarda en el almacenamiento local del navegador de ese dispositivo. Usa siempre el mismo navegador y no borres sus datos para conservarla. No se sincroniza entre dispositivos.
 
 ## Empezar a jugar
 
 - El mapa aparece al principio de la pantalla. Toca una región para seleccionarla; su capital, población e instalaciones se muestran en el panel de territorio.
-- Usa **+ / −** para acercar o alejar el mapa. En pantallas táctiles puedes arrastrar para mover el mapa; pellizca con dos dedos para cambiar el zoom.
+- Usa **+ / −** para acercar o alejar el mapa. Arrastra con un dedo en el fondo del mapa para moverlo; pellizca con dos dedos para cambiar el zoom.
 - El panel de gobierno muestra tesoro, industria, estabilidad e investigación.
 - En el panel de territorio, toca **Construir** para invertir en un cuartel, fábrica o centro de investigación. Una fábrica aumenta la industria; un centro I+D aumenta la investigación diaria.
 - Elige **Ⅱ** para pausar, **▶** para velocidad normal y **▶▶** para acelerar. El calendario avanza mientras la pestaña del juego está abierta. Al cerrar la pestaña, la simulación se detiene.
